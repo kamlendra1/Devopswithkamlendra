@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>devopswithkamlendra | DevOps Documentation</title>
+  <meta name="description" content="DevOps documentation and notes by Kamlendra Singh.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="network" aria-hidden="true"></canvas>
+
+  <header class="header">
+    <nav class="nav container">
+      <a href="#home" class="logo">devops<span>with</span>kamlendra</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#documentation">Documentation</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div id="homeView">
+      <section id="home" class="hero container">
+        <div>
+          <p class="tag">DevOps &bull; Cloud &bull; Automation</p>
+          <h1>Build. Ship. <span>Automate.</span></h1>
+          <p class="lead">I'm Kamlendra Singh. Explore the DevOps toolchain, one tool at a time, with clear and practical documentation.</p>
+          <div class="actions">
+            <a href="#documentation" class="btn btn-primary">Documentation</a>
+            <a href="#about" class="btn btn-outline">About Me</a>
+          </div>
+        </div>
+        <div class="terminal" aria-hidden="true">
+          <div class="dots"><i></i><i></i><i></i></div>
+          <pre><code id="typing"></code><span class="cursor">_</span></pre>
+        </div>
+      </section>
+
+      <section class="container" aria-label="CI/CD pipeline">
+        <ol class="pipeline" id="pipeline">
+          <li>Plan</li><li>Code</li><li>Build</li><li>Test</li>
+          <li>Release</li><li>Deploy</li><li>Operate</li><li>Monitor</li>
+        </ol>
+      </section>
+
+      <section id="about" class="section container">
+        <h2>About <span>Me</span></h2>
+        <div class="about">
+          <div>
+<h3>Passion for DevOps. Purpose to Help.</h3>
+<p>I'm <strong>Kamlendra Singh</strong> from Jaipur, Rajasthan, with <strong>1 year of experience in freelancing and contract-based work</strong>. It taught me to take ownership, meet deadlines and deliver quality.</p>
+<p>DevOps is my passion. I enjoy exploring how <strong>Linux, networking, Git, containers, CI/CD and cloud</strong> come together to take software from a developer's laptop to production.</p>
+<p>Through <strong>devopswithkamlendra</strong>, I help people with simple, practical content that makes complex topics easier to understand.</p>
+<p>I'm building a community where we share knowledge and grow together. <strong>Follow along and be a part of it!</strong></p>
+            <h4>Core Focus</h4>
+            <ul class="chips" id="skills"></ul>
+            <a href="https://www.instagram.com/devopswithkamlendra/" class="btn btn-instagram" target="_blank" rel="noopener">Follow on Instagram</a>
+          </div>
+          <div class="photo">
+            <div class="orbit"></div>
+            <img src="img.jpeg" alt="Kamlendra Singh">
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section id="docsView" class="section container" hidden>
+      <h2>DevOps <span>Documentation</span></h2>
+      <p class="subtitle">Select a tool to open it.</p>
+      <div class="tool-grid" id="toolGrid"></div>
+      <article class="detail" id="detail" hidden></article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> devopswithkamlendra. All rights reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
